@@ -1,0 +1,1967 @@
+[
+    {
+      "id": "mystery-001",
+      "category": "Mystery",
+      "description_match": "A psychological thriller about a woman who becomes obsessed with a couple she watches from her train window, leading to a web of lies and murder.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Girl+on+the+Train",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 12.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B01N7R9K5L"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/the-girl-on-train/p/itmfa4gzghz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Couldn't put it down! Twists kept me guessing until the end."
+        },
+        {
+          "rating": 4,
+          "text": "Gripping story, but some characters felt underdeveloped."
+        },
+        {
+          "rating": 3,
+          "text": "Predictable in parts, still an entertaining read."
+        },
+        {
+          "rating": 5,
+          "text": "Masterful suspense that lingers long after finishing."
+        }
+      ],
+      "title": "The Girl on the Train"
+    },
+    {
+      "id": "mystery-002",
+      "category": "Mystery",
+      "description_match": "A woman disappears, and her husband becomes the prime suspect in this tale of marriage, deception, and dark secrets.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=Gone+Girl",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 9.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B00J97HL0Y"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/gone-girl/p/itme2j4zqgz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/gone-girl-gillian-flynn/1111379450"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Mind-blowing plot twists! A modern classic."
+        },
+        {
+          "rating": 4,
+          "text": "Intense and clever, though ending divided me."
+        },
+        {
+          "rating": 3,
+          "text": "Engaging, but too cynical for my taste."
+        }
+      ],
+      "title": "Gone Girl"
+    },
+    {
+      "id": "mystery-003",
+      "category": "Mystery",
+      "description_match": "A famous painter stops speaking after murdering her husband, and a psychotherapist tries to uncover the truth.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Silent+Patient",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 14.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B07DPTCQKJ"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/silent-patient/p/itmfbq4gzghz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Shocking reveal! One of the best thrillers I've read."
+        },
+        {
+          "rating": 4,
+          "text": "Fast-paced, but some plot holes bothered me."
+        },
+        {
+          "rating": 5,
+          "text": "Addictive and brilliantly written."
+        }
+      ],
+      "title": "The Silent Patient"
+    },
+    {
+      "id": "mystery-004",
+      "category": "Mystery",
+      "description_match": "A Harvard symbologist unravels a conspiracy involving religious artifacts and secret societies.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Da+Vinci+Code",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 8.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0307474275"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/da-vinci-code/p/itmfa4gzqgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Thrilling page-turner with fascinating history."
+        },
+        {
+          "rating": 3,
+          "text": "Fun, but factually inaccurate in places."
+        },
+        {
+          "rating": 5,
+          "text": "Couldn't stop reading, loved the puzzles."
+        },
+        {
+          "rating": 2,
+          "text": "Overhyped; the writing is mediocre."
+        }
+      ],
+      "title": "The Da Vinci Code"
+    },
+    {
+      "id": "mystery-005",
+      "category": "Mystery",
+      "description_match": "Ten strangers are invited to an island and murdered one by one, in this classic whodunit.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=And+Then+There+Were+None",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 7.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0062073486"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/and-then-there-were-none/p/itmfbq4gzqgz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/and-then-there-were-none-agatha-christie/1100303907"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Timeless masterpiece of suspense."
+        },
+        {
+          "rating": 4,
+          "text": "Great tension, dated language though."
+        },
+        {
+          "rating": 5,
+          "text": "Perfect mystery, no loose ends."
+        }
+      ],
+      "title": "And Then There Were None"
+    },
+    {
+      "id": "mystery-006",
+      "category": "Mystery",
+      "description_match": "A village mystery where the detective uncovers betrayal and murder in unexpected ways.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Murder+of+Roger+Ackroyd",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 6.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0062075632"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/murder-roger-ackroyd/p/itmfa4gzrghz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Brilliant twist that changed mystery forever."
+        },
+        {
+          "rating": 4,
+          "text": "Clever, but slow build-up."
+        },
+        {
+          "rating": 3,
+          "text": "Good, but I saw the ending coming."
+        }
+      ],
+      "title": "The Murder of Roger Ackroyd"
+    },
+    {
+      "id": "mystery-007",
+      "category": "Mystery",
+      "description_match": "A domestic thriller about lies in a seemingly perfect suburb.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=Big+Little+Lies",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 13.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0425276665"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/big-little-lies/p/itmfbq4gzsghz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Witty and suspenseful, loved the characters."
+        },
+        {
+          "rating": 4,
+          "text": "Entertaining, but the TV show was better."
+        },
+        {
+          "rating": 5,
+          "text": "Sharp social commentary with a killer plot."
+        }
+      ],
+      "title": "Big Little Lies"
+    },
+    {
+      "id": "mystery-008",
+      "category": "Mystery",
+      "description_match": "An agoraphobic woman witnesses a crime from her window, but is anyone believing her?",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Woman+in+the+Window",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 11.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0062670550"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/woman-window/p/itmfa4gzthgz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/the-woman-in-the-window-a-j-finn/1126995923"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Hitchcockian fun, kept me on edge."
+        },
+        {
+          "rating": 3,
+          "text": "Okay thriller, nothing groundbreaking."
+        },
+        {
+          "rating": 4,
+          "text": "Addictive read despite flaws."
+        }
+      ],
+      "title": "The Woman in the Window"
+    },
+    {
+      "id": "mystery-009",
+      "category": "Mystery",
+      "description_match": "A reporter returns to her hometown to cover a murder, confronting her own traumatic past.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=Sharp+Objects",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 10.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0307341550"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/sharp-objects/p/itmfbq4gzu gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Dark and disturbing, Flynn at her best."
+        },
+        {
+          "rating": 4,
+          "text": "Creepy atmosphere, strong writing."
+        },
+        {
+          "rating": 3,
+          "text": "Intense, but ending was abrupt."
+        },
+        {
+          "rating": 5,
+          "text": "Unforgettable characters and twists."
+        }
+      ],
+      "title": "Sharp Objects"
+    },
+    {
+      "id": "mystery-010",
+      "category": "Mystery",
+      "description_match": "A private detective investigates a model's death, uncovering a celebrity scandal.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Cuckoo%27s+Calling",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 15.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/031820648X"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/cuckoos-calling/p/itmfa4gzzhgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Solid detective story, great debut."
+        },
+        {
+          "rating": 5,
+          "text": "Rowling shines in crime genre too."
+        },
+        {
+          "rating": 3,
+          "text": "Long-winded, but plot holds up."
+        }
+      ],
+      "title": "The Cuckoo's Calling"
+    },
+    {
+      "id": "mystery-011",
+      "category": "Mystery",
+      "description_match": "A cozy mystery about a group of retirees solving crimes in their village.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Thursday+Murder+Club",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 16.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/1982137400"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/thursday-murder-club/p/itmfbq4gzvghz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Charming and funny, perfect cozy read."
+        },
+        {
+          "rating": 4,
+          "text": "Light-hearted, with clever twists."
+        },
+        {
+          "rating": 3,
+          "text": "Fun, but not much depth."
+        }
+      ],
+      "title": "The Thursday Murder Club"
+    },
+    {
+      "id": "mystery-012",
+      "category": "Mystery",
+      "description_match": "A wedding on a remote island turns deadly as secrets unravel.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Guest+List",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 13.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0062868947"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/guest-list/p/itmfa4gzwhgz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/the-guest-list-lucy-foley/1134065493"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Atmospheric and twisty, loved the setting."
+        },
+        {
+          "rating": 5,
+          "text": "Unputdownable locked-room mystery."
+        },
+        {
+          "rating": 3,
+          "text": "Good suspense, characters stereotypical."
+        }
+      ],
+      "title": "The Guest List"
+    },
+    {
+      "id": "mystery-013",
+      "category": "Mystery",
+      "description_match": "A group of friends reunite in a remote lodge, and a storm traps them with a killer.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Hunting+Party",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 12.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0062933110"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/hunting-party/p/itmfbq4gzwghz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Tense and chilling, great whodunit."
+        },
+        {
+          "rating": 4,
+          "text": "Suspenseful, but ending predictable."
+        },
+        {
+          "rating": 4,
+          "text": "Strong atmosphere, solid plot."
+        }
+      ],
+      "title": "The Hunting Party"
+    },
+    {
+      "id": "mystery-014",
+      "category": "Mystery",
+      "description_match": "A locked-room mystery presented as a play script, full of red herrings.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Appeal",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 17.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0593421469"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/appeal/p/itmfa4gzyhgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Unique format, brilliantly executed."
+        },
+        {
+          "rating": 4,
+          "text": "Clever and engaging, loved the structure."
+        },
+        {
+          "rating": 3,
+          "text": "Interesting, but confusing at first."
+        }
+      ],
+      "title": "The Appeal"
+    },
+    {
+      "id": "mystery-015",
+      "category": "Mystery",
+      "description_match": "A woman checks into a luxurious Paris apartment, only to discover dark secrets.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Paris+Apartment",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 14.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0063000299"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/paris-apartment/p/itmfbq4gzzghz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Twisty and atmospheric, great setting."
+        },
+        {
+          "rating": 5,
+          "text": "Non-stop suspense in Paris."
+        },
+        {
+          "rating": 3,
+          "text": "Fun read, but plot contrived."
+        },
+        {
+          "rating": 4,
+          "text": "Enjoyed the international flair."
+        }
+      ],
+      "title": "The Paris Apartment"
+    },
+    {
+      "id": "mystery-016",
+      "category": "Mystery",
+      "description_match": "A family reunion turns deadly when everyone has a motive and opportunity.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=Everyone+in+My+Family+Has+Killed+Someone",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 18.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/006327266X"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/everyone-family-killed-someone/p/itmfa4gzz0gz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/everyone-in-my-family-has-killed-someone-benjamin-stevenson/1141085153"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Hilarious meta-mystery, highly original."
+        },
+        {
+          "rating": 4,
+          "text": "Witty and clever, fun ride."
+        },
+        {
+          "rating": 5,
+          "text": "Best new mystery in years."
+        }
+      ],
+      "title": "Everyone in My Family Has Killed Someone"
+    },
+    {
+      "id": "mystery-017",
+      "category": "Mystery",
+      "description_match": "A slow-burning thriller about revenge and family secrets.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=A+Slow+Fire+Burning",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 11.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0735221246"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/slow-fire-burning/p/itmfbq4gzz1gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Intriguing characters, solid suspense."
+        },
+        {
+          "rating": 3,
+          "text": "Decent, but not her best work."
+        },
+        {
+          "rating": 4,
+          "text": "Good psychological depth."
+        }
+      ],
+      "title": "A Slow Fire Burning"
+    },
+    {
+      "id": "mystery-018",
+      "category": "Mystery",
+      "description_match": "University students face a killer inspired by Greek tragedy.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Maidens",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 15.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/1250304458"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/maidens/p/itmfa4gzz2gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Mythology twist adds intrigue."
+        },
+        {
+          "rating": 3,
+          "text": "Promising but fell flat."
+        },
+        {
+          "rating": 5,
+          "text": "Dark academia at its finest."
+        }
+      ],
+      "title": "The Maidens"
+    },
+    {
+      "id": "mystery-019",
+      "category": "Mystery",
+      "description_match": "A cryptic postcard leads to a disappearance in a small town.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Postscript+Murders",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 10.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0062938171"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/postscript-murders/p/itmfbq4gzz3gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Cozy with a sharp edge."
+        },
+        {
+          "rating": 5,
+          "text": "Delightful senior sleuths."
+        },
+        {
+          "rating": 3,
+          "text": "Light, easy read."
+        },
+        {
+          "rating": 4,
+          "text": "Fun series starter."
+        }
+      ],
+      "title": "The Postscript Murders"
+    },
+    {
+      "id": "mystery-020",
+      "category": "Mystery",
+      "description_match": "A dog's disappearance uncovers a neighborhood's hidden dangers.",
+      "image_url": "https://via.placeholder.com/300x400/000080/FFFFFF?text=The+Marlow+Murder+Club",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 16.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0593297678"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/marlow-murder-club/p/itmfa4gzz4gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Charming British mystery."
+        },
+        {
+          "rating": 4,
+          "text": "Gentle pace, pleasant characters."
+        },
+        {
+          "rating": 4,
+          "text": "Enjoyable cozy tale."
+        }
+      ],
+      "title": "The Marlow Murder Club"
+    },
+    {
+      "id": "romance-001",
+      "category": "Romance",
+      "description_match": "A forbidden office romance between a CEO and his assistant turns into something deeper.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=The+Fine+Print",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 13.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B08L5K3V6M"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/fine-print/p/itmfbq4gzz5gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Steamy and sweet, perfect enemies to lovers."
+        },
+        {
+          "rating": 4,
+          "text": "Fun read, though tropes are familiar."
+        },
+        {
+          "rating": 3,
+          "text": "Hot scenes, but plot thin."
+        }
+      ],
+      "title": "The Fine Print"
+    },
+    {
+      "id": "romance-002",
+      "category": "Romance",
+      "description_match": "Two strangers fake a marriage for inheritance, falling in love along the way.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=The+Marriage+Game",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 11.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/1984801394"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/marriage-game/p/itmfa4gzz6gz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/the-marriage-game-maisey-yates/1136800259"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Heartwarming and hilarious fake marriage trope."
+        },
+        {
+          "rating": 4,
+          "text": "Charming characters, light-hearted fun."
+        },
+        {
+          "rating": 4,
+          "text": "Sweet romance, predictable but enjoyable."
+        }
+      ],
+      "title": "The Marriage Game"
+    },
+    {
+      "id": "romance-003",
+      "category": "Romance",
+      "description_match": "A small-town baker and a big-city lawyer clash in a battle for her bakery.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Beach+Read",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 14.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/1984802196"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/beach-read/p/itmfbq4gzz7gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Witty banter and emotional depth."
+        },
+        {
+          "rating": 5,
+          "text": "Best contemporary romance this year."
+        },
+        {
+          "rating": 3,
+          "text": "Good chemistry, slow start."
+        }
+      ],
+      "title": "Beach Read"
+    },
+    {
+      "id": "romance-004",
+      "category": "Romance",
+      "description_match": "A billionaire and a struggling artist find love in unexpected places.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Twisted+Love",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 9.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B0854K3Z6K"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/twisted-love/p/itmfa4gzz8gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Spicy and addictive series starter."
+        },
+        {
+          "rating": 3,
+          "text": "Hot, but alpha male too much."
+        },
+        {
+          "rating": 5,
+          "text": "Obsessed with this dark romance."
+        }
+      ],
+      "title": "Twisted Love"
+    },
+    {
+      "id": "romance-005",
+      "category": "Romance",
+      "description_match": "Two rivals in a cooking competition ignite a passionate affair.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=From+Enemies+to+Lovers",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 12.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B09MWP6L5S"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/enemies-lovers/p/itmfbq4gzz9gz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/from-enemies-to-lovers-various/1140023456"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Delicious tension and romance."
+        },
+        {
+          "rating": 4,
+          "text": "Fun foodie romance."
+        },
+        {
+          "rating": 4,
+          "text": "Steamy kitchen scenes!"
+        }
+      ],
+      "title": "From Enemies to Lovers"
+    },
+    {
+      "id": "romance-006",
+      "category": "Romance",
+      "description_match": "A holiday romance between a Grinch-like man and a cheerful woman.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=If+the+Shoe+Fits",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 10.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0593201435"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/if-shoe-fits/p/itmfa4gzza gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Cinderella retelling with heart."
+        },
+        {
+          "rating": 4,
+          "text": "Cozy and romantic."
+        },
+        {
+          "rating": 3,
+          "text": "Cute, but predictable."
+        }
+      ],
+      "title": "If the Shoe Fits"
+    },
+    {
+      "id": "romance-007",
+      "category": "Romance",
+      "description_match": "A second-chance romance in a coastal town.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Every+Summer+After",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 15.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0593438532"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/every-summer-after/p/itmfbq4gz0agz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Emotional and nostalgic."
+        },
+        {
+          "rating": 4,
+          "text": "Beautiful setting, touching story."
+        },
+        {
+          "rating": 5,
+          "text": "Tears and smiles galore."
+        }
+      ],
+      "title": "Every Summer After"
+    },
+    {
+      "id": "romance-008",
+      "category": "Romance",
+      "description_match": "A fake dating scheme between friends turns real.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=The+Road+Trip",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 13.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0593318079"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/road-trip/p/itmfa4gzzbagz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Road trip adventures and romance."
+        },
+        {
+          "rating": 5,
+          "text": "Friends to lovers done right."
+        },
+        {
+          "rating": 3,
+          "text": "Fun, but side plots distracting."
+        }
+      ],
+      "title": "The Road Trip"
+    },
+    {
+      "id": "romance-009",
+      "category": "Romance",
+      "description_match": "A grumpy/sunshine romance in a bookstore.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Book+Lovers",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 14.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0593334835"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/book-lovers/p/itmfbq4gz0bgz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/book-lovers-emily-henry/1139335884"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Hilarious and heartfelt bookish romance."
+        },
+        {
+          "rating": 5,
+          "text": "Henry's best yet!"
+        },
+        {
+          "rating": 4,
+          "text": "Loved the meta elements."
+        }
+      ],
+      "title": "Book Lovers"
+    },
+    {
+      "id": "romance-010",
+      "category": "Romance",
+      "description_match": "A vacation fling that becomes more.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=People+We+Meet+on+Vacation",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 12.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/059332047X"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/people-meet-vacation/p/itmfa4gzzcgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Joyful and steamy best friends romance."
+        },
+        {
+          "rating": 4,
+          "text": "Vibrant settings, relatable characters."
+        },
+        {
+          "rating": 3,
+          "text": "Good, but expected more depth."
+        }
+      ],
+      "title": "People We Meet on Vacation"
+    },
+    {
+      "id": "romance-011",
+      "category": "Romance",
+      "description_match": "A royal romance with a commoner.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=The+Royal+Treatment",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 9.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B08WJK2Y8S"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/royal-treatment/p/itmfbq4gz0cgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Fairy tale fun with heat."
+        },
+        {
+          "rating": 5,
+          "text": "Prince charming done modern."
+        },
+        {
+          "rating": 4,
+          "text": "Light and escapist."
+        }
+      ],
+      "title": "The Royal Treatment"
+    },
+    {
+      "id": "romance-012",
+      "category": "Romance",
+      "description_match": "A sports romance between a hockey player and a baker.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=The+Bombay+Rose",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 11.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B09B2R9L5P"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/bombay-rose/p/itmfa4gzzdgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Sweet and sporty romance."
+        },
+        {
+          "rating": 4,
+          "text": "Fun team dynamics."
+        },
+        {
+          "rating": 3,
+          "text": "Cute, but clichéd."
+        },
+        {
+          "rating": 5,
+          "text": "Goal! Scored my heart."
+        }
+      ],
+      "title": "The Bombay Rose"
+    },
+    {
+      "id": "romance-013",
+      "category": "Romance",
+      "description_match": "A forbidden romance between a teacher and student (former).",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Praise",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 13.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B09M5K3Z5K"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/praise/p/itmfbq4gz0dgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Spicy and taboo, loved it."
+        },
+        {
+          "rating": 4,
+          "text": "Intense chemistry."
+        },
+        {
+          "rating": 2,
+          "text": "Too dark for me."
+        }
+      ],
+      "title": "Praise"
+    },
+    {
+      "id": "romance-014",
+      "category": "Romance",
+      "description_match": "A music festival romance with rockstars.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Rock+Hard",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 10.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B07H5K3Z6L"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/rock-hard/p/itmfa4gzzegz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/rock-hard-various/1134567890"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Rockin' good romance."
+        },
+        {
+          "rating": 4,
+          "text": "Great beats and hearts."
+        },
+        {
+          "rating": 4,
+          "text": "Melodic love story."
+        }
+      ],
+      "title": "Rock Hard"
+    },
+    {
+      "id": "romance-015",
+      "category": "Romance",
+      "description_match": "A holiday fake relationship that becomes real.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Winter+Renegades",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 8.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B08J5K3Z7M"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/winter-renegades/p/itmfa4gz0egz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Festive and flirty."
+        },
+        {
+          "rating": 4,
+          "text": "Warm holiday vibes."
+        },
+        {
+          "rating": 5,
+          "text": "Snowy romance magic."
+        }
+      ],
+      "title": "Winter Renegades"
+    },
+    {
+      "id": "romance-016",
+      "category": "Romance",
+      "description_match": "A chef and critic's enemies to lovers story.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Taste+of+Desire",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 12.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B09N5K3Z8N"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/taste-desire/p/itmfa4gzzf gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Sizzling culinary romance."
+        },
+        {
+          "rating": 5,
+          "text": "Delicious tension."
+        },
+        {
+          "rating": 3,
+          "text": "Tasty but short."
+        }
+      ],
+      "title": "Taste of Desire"
+    },
+    {
+      "id": "romance-017",
+      "category": "Romance",
+      "description_match": "A librarian and firefighter's slow-burn romance.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Hot+for+the+Teacher",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 14.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B0A5K3Z9P"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/hot-teacher/p/itmfbq4gz0f gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Fiery and sweet."
+        },
+        {
+          "rating": 4,
+          "text": "Warm library vibes."
+        },
+        {
+          "rating": 5,
+          "text": "Burns bright!"
+        }
+      ],
+      "title": "Hot for the Teacher"
+    },
+    {
+      "id": "romance-018",
+      "category": "Romance",
+      "description_match": "A vampire and human's forbidden love.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Eternal+Flame",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 11.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B07P5K3ZAQ"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/eternal-flame/p/itmfa4gzzggz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Paranormal passion."
+        },
+        {
+          "rating": 5,
+          "text": "Undying love story."
+        },
+        {
+          "rating": 3,
+          "text": "Bite-sized fun."
+        }
+      ],
+      "title": "Eternal Flame"
+    },
+    {
+      "id": "romance-019",
+      "category": "Romance",
+      "description_match": "A cowboy and city girl's ranch romance.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Rodeo+Heart",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 9.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B08Q5K3ZBR"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/rodeo-heart/p/itmfa4gz0ggz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/rodeo-heart-various/1141234567"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Yeehaw romance!"
+        },
+        {
+          "rating": 4,
+          "text": "Rustic charm."
+        },
+        {
+          "rating": 4,
+          "text": "Lassoed my heart."
+        }
+      ],
+      "title": "Rodeo Heart"
+    },
+    {
+      "id": "romance-020",
+      "category": "Romance",
+      "description_match": "A tech mogul and barista's coffee shop meet-cute.",
+      "image_url": "https://via.placeholder.com/300x400/FF0080/FFFFFF?text=Brewed+with+Love",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 10.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/B09R5K3ZCS"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/brewed-love/p/itmfa4gzzhgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Percolating passion."
+        },
+        {
+          "rating": 4,
+          "text": "Aromatic and sweet."
+        },
+        {
+          "rating": 3,
+          "text": "Mildly entertaining."
+        }
+      ],
+      "title": "Brewed with Love"
+    },
+    {
+      "id": "fantasy-001",
+      "category": "Fantasy",
+      "description_match": "In a land where summers and winters can last years, intrigue and warfare among noble families threaten the realm as winter approaches, bringing supernatural threats.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=A+Game+of+Thrones",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 9.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0553593714"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/game-thrones/p/itmfa4gzzi gz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Gripping political intrigue and complex characters make this a standout epic."
+        },
+        {
+          "rating": 4,
+          "text": "Strong world-building, though the pacing can be slow at times."
+        },
+        {
+          "rating": 3,
+          "text": "Enjoyed the story, but some plot twists felt predictable."
+        }
+      ],
+      "title": "A Game of Thrones"
+    },
+    {
+      "id": "fantasy-002",
+      "category": "Fantasy",
+      "description_match": "A collection of Tolkien's masterpieces including The Hobbit and The Lord of the Rings, chronicling quests against dark forces in Middle-earth.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=J.R.R.+Tolkien+4-Book+Boxed+Set",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 45.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0544273443"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/j-r-r-tolkien-4-book-boxed-set/p/itmfbq4gzzjgz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/j-r-r-tolkien-4-book-boxed-set-j-r-r-tolkien/1111111111"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Timeless classic with rich lore and unforgettable adventures."
+        },
+        {
+          "rating": 4,
+          "text": "Beautiful edition, but wish it included more supplementary material."
+        },
+        {
+          "rating": 5,
+          "text": "Epic tales that inspired generations of fantasy fans."
+        },
+        {
+          "rating": 3,
+          "text": "Great stories, but the print size is too small for easy reading."
+        }
+      ],
+      "title": "J.R.R. Tolkien 4-Book Boxed Set"
+    },
+    {
+      "id": "fantasy-003",
+      "category": "Fantasy",
+      "description_match": "A young orphan named Kvothe seeks knowledge and revenge while recounting his life filled with magic, music, and mystery in a richly detailed world.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=The+Name+of+the+Wind",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 12.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0756404746"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/name-wind/p/itmfa4gzzkgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Masterful writing and deep character development shine through."
+        },
+        {
+          "rating": 4,
+          "text": "Engaging narrative, but the length might deter some readers."
+        },
+        {
+          "rating": 5,
+          "text": "One of the best fantasy debuts with vivid storytelling."
+        }
+      ],
+      "title": "The Name of the Wind"
+    },
+    {
+      "id": "fantasy-004",
+      "category": "Fantasy",
+      "description_match": "Epic tale of warring kingdoms, ancient mysteries, and heroes rising to face a looming apocalypse in a storm-ravaged world.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=The+Way+of+Kings",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 16.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0765376679"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/way-kings/p/itmfbq4gzzlgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Intricate plot and massive scope make it a page-turner."
+        },
+        {
+          "rating": 4,
+          "text": "Ambitious start to a series, though it takes time to build momentum."
+        },
+        {
+          "rating": 5,
+          "text": "Sanderson's world-building is top-notch and immersive."
+        },
+        {
+          "rating": 3,
+          "text": "Detailed but overwhelming with too many characters initially."
+        }
+      ],
+      "title": "The Way of Kings"
+    },
+    {
+      "id": "fantasy-005",
+      "category": "Fantasy",
+      "description_match": "Children discover a magical world through a wardrobe, embarking on adventures with talking animals and battling evil forces.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=The+Chronicles+of+Narnia",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 25.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0064404994"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/chronicles-narnia/p/itmfa4gzzmgz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/the-chronicles-of-narnia-c-s-lewis/1100574033"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Charming and imaginative tales for all ages."
+        },
+        {
+          "rating": 4,
+          "text": "Wholesome stories, but some themes feel dated now."
+        },
+        {
+          "rating": 3,
+          "text": "Enjoyed as a child, less so as an adult reread."
+        }
+      ],
+      "title": "The Chronicles of Narnia"
+    },
+    {
+      "id": "fantasy-006",
+      "category": "Fantasy",
+      "description_match": "A group of young villagers is thrust into a sprawling quest to find the Dragon Reborn and save the world from the Dark One.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=The+Eye+of+the+World",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 11.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0312850093"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/eye-world/p/itmfbq4gzzngz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Solid epic start, but the series drags in later books."
+        },
+        {
+          "rating": 5,
+          "text": "Rich world and detailed lore captivate from the beginning."
+        },
+        {
+          "rating": 3,
+          "text": "Too long-winded for some, yet epic in scale."
+        }
+      ],
+      "title": "The Eye of the World"
+    },
+    {
+      "id": "fantasy-007",
+      "category": "Fantasy",
+      "description_match": "In a ash-covered world ruled by a immortal emperor, a crew of thieves plans a daring heist using ancient magic metals.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=Mistborn",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 13.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0765376830"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/mistborn/p/itmfa4gzzogz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Innovative magic system and thrilling heist plot."
+        },
+        {
+          "rating": 4,
+          "text": "Great concept, but the ending felt rushed."
+        },
+        {
+          "rating": 5,
+          "text": "Sanderson delivers another winner with clever twists."
+        }
+      ],
+      "title": "Mistborn"
+    },
+    {
+      "id": "fantasy-008",
+      "category": "Fantasy",
+      "description_match": "Lyra Belacqua navigates parallel worlds, daemons, and a conspiracy against soul-stealing in a battle for humanity's fate.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=His+Dark+Materials",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 22.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0375842461"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/his-dark-materials/p/itmfbq4gzzpgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Thought-provoking and adventurous with deep philosophy."
+        },
+        {
+          "rating": 4,
+          "text": "Engaging story, but controversial elements may divide readers."
+        },
+        {
+          "rating": 3,
+          "text": "Interesting premise, yet execution felt uneven."
+        }
+      ],
+      "title": "His Dark Materials"
+    },
+    {
+      "id": "fantasy-009",
+      "category": "Fantasy",
+      "description_match": "Young Fitz trains as an assassin in a royal court, grappling with loyalty, magic, and betrayal in the Six Duchies.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=Assassin%27s+Apprentice",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 10.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0007562256"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/assassins-apprentice/p/itmfa4gzzqgz4gzqh"
+        },
+        {
+          "platform": "barnesandnoble",
+          "link": "https://www.barnesandnoble.com/w/assassins-apprentice-robin-hobb/1100303908"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Emotional depth and character focus make it memorable."
+        },
+        {
+          "rating": 4,
+          "text": "Strong start to the series, slow-building at first."
+        },
+        {
+          "rating": 5,
+          "text": "Hobb's prose draws you into a vivid, painful world."
+        }
+      ],
+      "title": "Assassin's Apprentice"
+    },
+    {
+      "id": "fantasy-010",
+      "category": "Fantasy",
+      "description_match": "A farm boy finds a dragon egg and becomes a rider, joining a rebellion against an evil king in Alagaësia.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=Eragon",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 8.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/037582681X"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/eragon/p/itmfbq4gzzrgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 3,
+          "text": "Fun YA adventure, but clichéd and juvenile in parts."
+        },
+        {
+          "rating": 4,
+          "text": "Solid entry for young readers, with room for growth."
+        },
+        {
+          "rating": 2,
+          "text": "Overhyped; the plot follows too many familiar tropes."
+        }
+      ],
+      "title": "Eragon"
+    },
+    {
+      "id": "fantasy-011",
+      "category": "Fantasy",
+      "description_match": "A master thief and his crew pull off elaborate scams in a Venice-like city, facing betrayal and a deadly adversary.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=The+Lies+of+Locke+Lamora",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 12.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/055358894X"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/lies-locke-lamora/p/itmfa4gzzsgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Witty dialogue and clever cons make it addictive."
+        },
+        {
+          "rating": 4,
+          "text": "Hilarious heists, but violence can be graphic."
+        },
+        {
+          "rating": 5,
+          "text": "One of the best fantasy debuts with humor and heart."
+        }
+      ],
+      "title": "The Lies of Locke Lamora"
+    },
+    {
+      "id": "fantasy-012",
+      "category": "Fantasy",
+      "description_match": "A lone gunslinger seeks a mysterious man in a desolate world, blending western and fantasy elements in a quest across ruins.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=The+Gunslinger",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 9.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/1501143514"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/gunslinger/p/itmfbq4gzz tgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Intriguing start, but slow pace tests patience."
+        },
+        {
+          "rating": 3,
+          "text": "Atmospheric, yet the style feels dated and sparse."
+        },
+        {
+          "rating": 5,
+          "text": "Unique blend of genres with haunting imagery."
+        }
+      ],
+      "title": "The Gunslinger"
+    },
+    {
+      "id": "fantasy-013",
+      "category": "Fantasy",
+      "description_match": "Richard Cypher discovers his destiny as a wizard, battling dark forces and a tyrant in a world where magic comes with rules.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=Wizard%27s+First+Rule",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 11.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0765389821"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/wizards-first-rule/p/itmfa4gzzugz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Philosophical depth adds to the adventure."
+        },
+        {
+          "rating": 3,
+          "text": "Preachy at times, but engaging story overall."
+        },
+        {
+          "rating": 5,
+          "text": "Captivating blend of action and moral dilemmas."
+        }
+      ],
+      "title": "Wizard's First Rule"
+    },
+    {
+      "id": "fantasy-014",
+      "category": "Fantasy",
+      "description_match": "In a brutal world, a torturer, a noblewoman, and a barbarian unite against a power-hungry king amid political intrigue and violence.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=The+Blade+Itself",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 10.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/159102595X"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/blade-itself/p/itmfa4gzzvgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Dark and gritty with flawed, relatable characters."
+        },
+        {
+          "rating": 4,
+          "text": "Subversive take on fantasy tropes, very enjoyable."
+        },
+        {
+          "rating": 3,
+          "text": "Harsh realism, but some violence feels gratuitous."
+        }
+      ],
+      "title": "The Blade Itself"
+    },
+    {
+      "id": "fantasy-015",
+      "category": "Fantasy",
+      "description_match": "Mythic tales of creation, elves, and wars against dark forces in the early history of Middle-earth, compiled as Tolkien's legendarium.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=The+Silmarillion",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 13.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0544338014"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/silmarillion/p/itmfa4gzzwgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Deep lore for fans, but dense and challenging read."
+        },
+        {
+          "rating": 3,
+          "text": "Epic in scope, yet prose is more like scripture."
+        },
+        {
+          "rating": 5,
+          "text": "Essential for understanding Tolkien's universe."
+        }
+      ],
+      "title": "The Silmarillion"
+    },
+    {
+      "id": "fantasy-016",
+      "category": "Fantasy",
+      "description_match": "Soldiers and assassins clash in a vast empire, uncovering plots involving gods, magic, and an ancient curse in the Malazan world.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=Gardens+of+the+Moon",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 11.49,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0765348780"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/gardens-moon/p/itmfbq4gzzxgz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4,
+          "text": "Complex and ambitious, with rich history."
+        },
+        {
+          "rating": 3,
+          "text": "Hard to follow for newcomers, but rewarding."
+        },
+        {
+          "rating": 5,
+          "text": "One of the most detailed fantasy worlds out there."
+        }
+      ],
+      "title": "Gardens of the Moon"
+    },
+    {
+      "id": "fantasy-017",
+      "category": "Fantasy",
+      "description_match": "A grandfather recounts a swashbuckling tale of true love, revenge, and giants between a farm boy and a princess in a fictional world.",
+      "image_url": "https://via.placeholder.com/300x400/0080FF/FFFFFF?text=The+Princess+Bride",
+      "last_updated": "2025-11-19T12:00:00Z",
+      "price": 8.99,
+      "product_links": [
+        {
+          "platform": "amazon",
+          "link": "https://www.amazon.com/dp/0345418265"
+        },
+        {
+          "platform": "flipkart",
+          "link": "https://www.flipkart.com/princess-bride/p/itmfa4gzzygz4gzqh"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "text": "Inconceivable! A perfect blend of humor and adventure."
+        },
+        {
+          "rating": 5,
+          "text": "As you wish - timeless romance and wit."
+        },
+        {
+          "rating": 4,
+          "text": "Fun and quotable, though book differs from movie."
+        }
+      ],
+      "title": "The Princess Bride"
+    }
+]
